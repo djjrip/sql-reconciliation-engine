@@ -1,0 +1,29 @@
+{
+  "name": "sql-reconciliation-engine",
+  "version": "1.0.0",
+  "description": "Enterprise-grade database schema reconciliation and financial transaction auditing engine inspired by NCR Atleos operations.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "demo": "tsx src/examples/demo.ts"
+  },
+  "keywords": [
+    "sql",
+    "reconciliation",
+    "finance",
+    "ledger",
+    "drizzle",
+    "schema",
+    "atleos"
+  ],
+  "author": "Jayson Quindao <djjrip>",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Compilation Output
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS specific files
+.DS_Store
+Thumbs.db
