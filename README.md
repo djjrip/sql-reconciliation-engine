@@ -102,6 +102,14 @@ console.log(`Reconciliation Success Rate: ${complianceReport.overallAccuracyRate
 
 ---
 
+## Need Help With Reconciliation or Payment Ops?
+
+* **$150 Trial — Payment Ops Review:** Focused review of ledger matching, variance handling, and schema safety — **[Book via Payment Ops](https://djjrip.github.io/payment-ops.html)**
+* **$499 Audit — Reliability & Webhook Audit:** End-to-end payment flow audit with remediation guidance — **[View Audit Options](https://djjrip.github.io/audit.html)**
+* **Scoped Engineering Sprints:** **[djjrip.github.io/hire-now.html](https://djjrip.github.io/hire-now.html)** | **[jquindao1@icloud.com](mailto:jquindao1@icloud.com?subject=SQL%20Reconciliation%20Audit)**
+
+---
+
 ## License
 
 MIT
